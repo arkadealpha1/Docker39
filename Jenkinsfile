@@ -3,7 +3,7 @@ pipeline{
   stages{
     stage('#1.Checkout'){
       steps{
-        git url:'https://github.com/arkadealpha1/Docker39',branch:'main'
+        git url:'https://github.com/arkadealpha1/Docker39.git',branch:'main'
       }
     }
 
